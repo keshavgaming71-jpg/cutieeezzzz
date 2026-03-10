@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For You ❤️</title>
+
+<style>
+
+body{
+background:#ffd6e7;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+font-family:cursive;
+text-align:center;
+}
+
+.container{
+max-width:400px;
+}
+
+h1{
+color:#ff2e88;
+margin-bottom:40px;
+}
+
+.heart{
+font-size:100px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.heart:active{
+transform:scale(1.3);
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Tap on the heart to open my heart ❤️</h1>
+
+<div class="heart" id="heart">❤️</div>
+
+</div>
+
+<script>
+
+let heart = document.getElementById("heart");
+
+heart.addEventListener("touchmove", function(){
+window.location.href="page4.html";
+});
+
+heart.addEventListener("mousedown", function(){
+window.location.href="page4.html";
+});
+
+</script>
+
+</body>
+</html>

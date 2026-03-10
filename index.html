@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>A little surprise</title>
+
+<style>
+
+body{
+background:#ffd6e7;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+font-family:cursive;
+text-align:center;
+}
+
+.container{
+animation: fade 2s ease-in-out infinite alternate;
+}
+
+h1{
+color:#ff2e88;
+font-size:35px;
+}
+
+@keyframes fade{
+from{opacity:0.5;}
+to{opacity:1;}
+}
+
+img{
+width:200px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<img src="hello-kitty.gif">
+
+<h1>Loading a little surprise for<br>Cutieeeeee 😋❤️‍🩹</h1>
+
+</div>
+
+<script>
+
+setTimeout(function(){
+window.location.href="page2.html";
+},4000)
+
+</script>
+
+</body>
+</html>
